@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Снос дома 5×7 (35 м²) — ценники: демонтаж, сваи, вывоз</title>
+<meta name="description" content="Цены на снос каркасного дома 5×7 на сваях: демонтаж кровли, стен, пола, выкручивание винтовых свай, контейнеры и вывоз мусора. Калькулятор сметы сноса, пакеты «под пятно».">
+<meta name="theme-color" content="#f5f2ed">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Снос дома 5×7 — ценники без сюрпризов">
+<meta property="og:description" content="Демонтаж от кровли до свай: прайс по работам, три пакета, калькулятор и вывоз мусора. Ориентир — от 2 500 ₽/м².">
+<meta property="og:image" content="preview-snos.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23211a16'/%3E%3Cpath d='M14 40 32 18l18 22' fill='none' stroke='%23e08a5f' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M20 40v12h24V40' fill='none' stroke='%23f5f2ed' stroke-width='5' stroke-linejoin='round' stroke-dasharray='6 6'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#f5f2ed; --card:#fff; --ink:#171310; --ink2:#3a332e; --muted:#857b73;
+    --line:#e6e0d7; --line2:#f2eee7;
+    --accent:#b9552f; --accent-d:#8f3f20; --accent-soft:#faeade;
+    --steel:#2f3a38; --steel-soft:#e8ece9;
+    --r:20px; --shadow:0 1px 2px rgba(23,19,16,.05), 0 18px 40px -24px rgba(23,19,16,.3);
+    --font:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);font-size:15px;line-height:1.5;
+       -webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4{margin:0;font-weight:650;letter-spacing:-.02em;line-height:1.1}
+  p{margin:0}
+  button,input,select{font-family:inherit;font-size:inherit;color:inherit}
+  a{color:inherit}
+  .wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+  .num{font-variant-numeric:tabular-nums}
+
+  /* header */
+  .top{position:sticky;top:0;z-index:40;background:rgba(245,242,237,.85);backdrop-filter:blur(14px);
+       border-bottom:1px solid rgba(230,224,215,.9)}
+  .top-in{display:flex;align-items:center;gap:18px;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .brand svg{width:30px;height:30px;flex:none}
+  .brand small{display:block;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);line-height:1}
+  .brand b{display:block;font-size:15px;line-height:1.15}
+  nav.topnav{margin-left:auto;display:flex;gap:24px;font-size:13.5px;color:var(--ink2)}
+  nav.topnav a{text-decoration:none;opacity:.85}
+  nav.topnav a:hover{opacity:1;color:var(--accent)}
+  @media(max-width:960px){nav.topnav{display:none}}
+  .btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:999px;
+       padding:11px 18px;font-size:13.5px;font-weight:600;cursor:pointer;text-decoration:none;transition:.16s;white-space:nowrap}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 8px 18px -12px rgba(23,19,16,.5)}
+  .btn.primary{background:var(--ink);border-color:var(--ink);color:#fff}
+  .btn.accent{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn.sm{padding:9px 14px;font-size:12.5px}
+  .btn svg{width:15px;height:15px}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+  .hero::before{content:"";position:absolute;inset:-200px -140px auto auto;width:720px;height:720px;border-radius:50%;
+    background:radial-gradient(circle at 42% 42%,#fbe9dc 0%,#f7efe6 45%,rgba(245,242,237,0) 72%);pointer-events:none}
+  .hero-in{position:relative;display:grid;grid-template-columns:1.02fr .98fr;gap:38px;align-items:center;padding:50px 0 46px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.15em;
+    text-transform:uppercase;color:var(--accent-d);background:var(--accent-soft);border-radius:999px;padding:7px 12px}
+  .hero h1{font-size:clamp(29px,4vw,48px);margin:16px 0 0;letter-spacing:-.035em}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero .lead{margin-top:16px;font-size:16px;color:var(--ink2);max-width:50ch}
+  .hero-cta{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+  .stats{display:flex;gap:20px;margin-top:30px;flex-wrap:wrap}
+  .stat b{display:block;font-size:19px;letter-spacing:-.02em}
+  .stat span{font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:700;white-space:nowrap}
+  .hero-visual{position:relative}
+  .viz{width:100%;height:auto;display:block}
+  .viz .tag{font:650 11px var(--font);fill:#fff}
+  .viz .tagSub{font:600 8.5px var(--font);fill:rgba(255,255,255,.75)}
+  .viz .lbl{font:600 9.5px var(--font);letter-spacing:.12em;text-transform:uppercase;fill:var(--muted)}
+  .herototal{position:absolute;left:0;top:0;background:#fff;border:1px solid var(--line);border-radius:16px;
+    padding:12px 16px;box-shadow:var(--shadow)}
+  .herototal span{display:block;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .herototal b{font-size:21px;letter-spacing:-.02em}
+  .herototal em{display:block;font-style:normal;font-size:11.5px;color:var(--muted);margin-top:2px}
+  @media(max-width:980px){.hero-in{grid-template-columns:1fr;gap:26px}.hero-visual{order:-1;max-width:460px}}
+  @media(max-width:600px){
+    .wrap{width:min(1200px,100% - 28px)}
+    .brand small{display:none}
+    .top-in{height:58px}
+    .hero-in{padding:26px 0 32px}
+    .herototal{position:static;display:inline-block;margin-top:12px}
+    .hero .lead{font-size:15px}
+  }
+
+  /* sections */
+  main{padding:34px 0 0}
+  .sec{margin-top:46px}
+  .sec:first-child{margin-top:0}
+  .sec-head{max-width:72ch;margin-bottom:20px}
+  .sec-head h2{font-size:clamp(22px,2.6vw,30px)}
+  .sec-head p{margin-top:10px;color:var(--ink2);font-size:14.5px}
+  .kicker{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-d);margin-bottom:8px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+
+  /* packages */
+  .packs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:960px){.packs{grid-template-columns:1fr}}
+  .pack{padding:22px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+  .pack h3{font-size:16.5px}
+  .pack .pdesc{font-size:12.5px;color:var(--muted);margin-top:5px;min-height:34px}
+  .pack .pprice{font-size:30px;font-weight:680;letter-spacing:-.03em;margin:14px 0 2px;line-height:1}
+  .pack .pfrom{font-size:11.5px;color:var(--muted);font-weight:600}
+  .pack ul{list-style:none;padding:0;margin:16px 0 0;font-size:12.5px;color:var(--ink2)}
+  .pack li{padding:6px 0 6px 20px;position:relative;border-top:1px dashed var(--line2)}
+  .pack li::before{content:"";position:absolute;left:2px;top:13px;width:9px;height:5px;border-left:1.8px solid var(--accent);
+     border-bottom:1.8px solid var(--accent);transform:rotate(-45deg)}
+  .pack .pfoot{margin-top:auto;padding-top:16px;font-size:12px;color:var(--muted)}
+  .pack .pfoot b{color:var(--ink)}
+  .pack.hl{background:linear-gradient(165deg,#1d2422,#232d2a);color:#fff;border-color:#1d2422}
+  .pack.hl .pdesc,.pack.hl .pfrom,.pack.hl .pfoot{color:#a9bdb5}
+  .pack.hl ul{color:#e7efeb}
+  .pack.hl li{border-color:rgba(255,255,255,.14)}
+  .pack.hl li::before{border-color:#7fd6b0}
+  .pack .badge{display:inline-block;align-self:flex-start;margin-bottom:9px;font-size:10px;font-weight:700;
+     letter-spacing:.1em;text-transform:uppercase;background:#7fd6b0;color:#12211b;border-radius:999px;padding:5px 9px}
+  .pack .save{font-size:11.5px;color:#7fd6b0;font-weight:650;margin-top:4px;display:block}
+
+  /* price grid */
+  .pgroup{margin-top:22px}
+  .pgroup h3{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);
+     display:flex;align-items:center;gap:10px;margin-bottom:10px}
+  .pgroup h3::after{content:"";flex:1;height:1px;background:var(--line)}
+  .pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:10px}
+  .price{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:4px;
+     transition:.15s}
+  .price:hover{border-color:#d8cfc4;box-shadow:0 10px 22px -18px rgba(23,19,16,.5)}
+  .price .prow{display:block}
+  .price .pname{font-size:13.5px;font-weight:600;letter-spacing:-.01em;display:block;min-height:0}
+  .price .pval{display:block;font-size:19px;font-weight:680;white-space:nowrap;letter-spacing:-.025em;margin-top:6px}
+  .price .pval small{font-size:11px;font-weight:600;color:var(--muted)}
+  .price .pnote{font-size:11.5px;color:var(--muted);line-height:1.45}
+  .price .pex{font-size:11.5px;color:var(--accent-d);font-weight:650;margin-top:2px}
+
+  /* calculator */
+  .grid{display:grid;grid-template-columns:370px minmax(0,1fr);gap:20px;align-items:start}
+  @media(max-width:1024px){.grid{grid-template-columns:1fr}.panel{position:static;max-height:none;overflow:visible}}
+  .panel{position:sticky;top:80px;max-height:calc(100vh - 104px);overflow:auto;padding:8px 20px 16px;scrollbar-width:thin}
+  .panel::-webkit-scrollbar{width:8px}
+  .panel::-webkit-scrollbar-thumb{background:#ded6cb;border-radius:9px}
+  .pgroup-in{padding:15px 0;border-bottom:1px solid var(--line2)}
+  .pgroup-in:last-child{border-bottom:0}
+  .pgroup-in > h4{display:flex;align-items:center;gap:9px;font-size:12px;font-weight:700;letter-spacing:.12em;
+     text-transform:uppercase;margin-bottom:13px}
+  .pgroup-in > h4 i{width:20px;height:20px;border-radius:6px;background:var(--accent-soft);color:var(--accent-d);display:grid;
+     place-items:center;font:700 10.5px var(--font);font-style:normal;flex:none}
+  .field{margin-bottom:13px}
+  .field.off{opacity:.42;pointer-events:none}
+  .field:last-child{margin-bottom:0}
+  .field .row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:7px}
+  .field label{font-size:13px;color:var(--ink2);font-weight:550}
+  .field .val{font-size:13px;font-weight:650;color:var(--accent-d)}
+  input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:22px;background:transparent;cursor:pointer}
+  input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:var(--line)}
+  input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;margin-top:-7px;border-radius:50%;
+    background:#fff;border:2px solid var(--accent);box-shadow:0 1px 4px rgba(23,19,16,.25)}
+  input[type=range]::-moz-range-track{height:4px;border-radius:4px;background:var(--line)}
+  input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#fff;border:2px solid var(--accent)}
+  .seg{display:flex;gap:4px;background:var(--line2);border-radius:12px;padding:4px}
+  .seg button{flex:1;border:0;background:transparent;border-radius:9px;padding:8px 5px;font-size:11.5px;font-weight:600;
+     color:var(--ink2);cursor:pointer;transition:.14s;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(23,19,16,.14)}
+  .seg.col{flex-wrap:wrap}
+  .seg.col button{flex:1 1 42%}
+  .checks{display:grid;gap:9px}
+  .switch{display:flex;align-items:center;gap:10px;cursor:pointer;font-size:13px;color:var(--ink2);font-weight:550}
+  .switch input{appearance:none;width:38px;height:22px;border-radius:99px;background:var(--line);position:relative;
+     cursor:pointer;transition:.18s;flex:none;margin:0}
+  .switch input::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;
+     box-shadow:0 1px 3px rgba(0,0,0,.25);transition:.18s}
+  .switch input:checked{background:var(--accent)}
+  .switch input:checked::after{left:19px}
+  .hint{font-size:11.5px;color:var(--muted);line-height:1.45;margin-top:6px}
+
+  /* results */
+  .results{display:flex;flex-direction:column;gap:16px;min-width:0}
+  .total{padding:24px 26px;background:linear-gradient(155deg,#161d1b 0%,#1e2724 55%,#2a2320 100%);color:#fff;border:0;
+     position:relative;overflow:hidden}
+  .total::after{content:"";position:absolute;right:-90px;top:-120px;width:340px;height:340px;border-radius:50%;
+     background:radial-gradient(circle,rgba(224,138,95,.28),transparent 65%)}
+  .total .tlabel{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#e0b8a2;font-weight:700}
+  .total .big{font-size:clamp(31px,4.6vw,46px);font-weight:680;letter-spacing:-.035em;margin:8px 0 4px}
+  .total .sub{font-size:13px;color:#cdbfb6}
+  .total .sub b{color:#fff}
+  .tmeta{display:flex;gap:20px;flex-wrap:wrap;margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.14)}
+  .tmeta div span{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#b8a79c;font-weight:700}
+  .tmeta div b{font-size:14.5px;font-weight:650}
+  .tactions{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap;position:relative;z-index:2}
+  .total .btn{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.18);color:#fff}
+  .total .btn.light{background:#fff;color:var(--ink);border-color:#fff}
+  .savebox{background:#eef6f1;border:1px solid #d6e8dd;border-radius:16px;padding:16px 18px;display:flex;gap:14px;align-items:center}
+  .savebox .ico{width:34px;height:34px;border-radius:10px;background:#1f6f54;color:#fff;display:grid;place-items:center;flex:none}
+  .savebox b{display:block;font-size:14px}
+  .savebox p{font-size:12px;color:#3b5a4c;margin-top:3px}
+  .savebox .amount{margin-left:auto;font-size:20px;font-weight:680;color:#175843;white-space:nowrap}
+
+  .lines{padding:4px 20px 14px}
+  .lhead{display:flex;align-items:baseline;justify-content:space-between;padding:14px 0 10px;border-bottom:1px solid var(--line)}
+  .lhead h3{font-size:16px}
+  .lhead span{font-size:12.5px;color:var(--muted)}
+  .lrow{display:grid;grid-template-columns:1fr auto auto;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line2);
+     align-items:baseline}
+  .lrow:last-child{border-bottom:0}
+  .lname{font-size:13px;color:var(--ink2);font-weight:550}
+  .lname small{display:block;color:var(--muted);font-size:11px;font-weight:500}
+  .lqty{font-size:11.5px;color:var(--muted);white-space:nowrap;text-align:right}
+  .lsum{font-size:13px;font-weight:650;white-space:nowrap;text-align:right;min-width:92px}
+  .lrow.zero{opacity:.45}
+
+  /* faq */
+  .faq{display:grid;gap:8px}
+  details.q{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  details.q summary{cursor:pointer;list-style:none;padding:15px 18px;font-size:14px;font-weight:600;display:flex;gap:12px;
+     align-items:center;transition:.15s}
+  details.q summary::-webkit-details-marker{display:none}
+  details.q summary:hover{background:#fcfaf7}
+  details.q summary::after{content:"+";margin-left:auto;font-weight:700;color:var(--accent);font-size:18px;line-height:1}
+  details.q[open] summary::after{content:"–"}
+  details.q p{padding:0 18px 16px;font-size:13.5px;color:var(--ink2);line-height:1.6}
+
+  /* contact */
+  .cta{margin-top:46px;border-radius:24px;padding:30px 32px;background:linear-gradient(160deg,#1d2422,#2a2320);color:#fff;
+     display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+  .cta h2{font-size:clamp(20px,2.4vw,26px);max-width:26ch}
+  .cta p{font-size:13.5px;color:#c9bdb4;margin-top:8px;max-width:44ch}
+  .cta .btnrow{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
+  .cta .btn{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.2);color:#fff}
+  .cta .btn.accent{background:var(--accent);border-color:var(--accent)}
+
+  footer{border-top:1px solid var(--line);margin-top:40px;padding:24px 0 40px;font-size:12.5px;color:var(--muted)}
+  .foot{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
+  .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,26px);background:var(--ink);color:#fff;padding:12px 18px;
+     border-radius:99px;font-size:13px;font-weight:600;box-shadow:0 10px 30px -8px rgba(0,0,0,.5);opacity:0;
+     pointer-events:none;transition:.22s;z-index:99}
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+
+  .printhead{display:none}
+  @media print{
+    :root{--bg:#fff;--shadow:none}
+    .top,.hero,.panel,.tactions,.cta,.toast,footer,#faq{display:none!important}
+    body{background:#fff;font-size:11.5px}
+    main{padding:0}
+    .printhead{display:block;margin:0 0 14px;padding-bottom:10px;border-bottom:2px solid #171310}
+    .printhead h1{font-size:20px}
+    .printhead .pmeta{display:flex;gap:16px;flex-wrap:wrap;font-size:11px;color:#3a332e;margin-top:6px}
+    .grid{display:block}
+    .card{box-shadow:none!important;break-inside:avoid}
+    .total{background:#171d1b!important;-webkit-print-color-adjust:exact;print-color-adjust:exact;margin-bottom:12px}
+    .packs{grid-template-columns:repeat(3,1fr);gap:10px}
+    .pack{padding:12px;overflow:visible}
+    .pack .pprice{font-size:18px}
+    .pack h3{font-size:14px}
+    .pack .pdesc,.pack ul,.pack .pfoot{font-size:10.5px}
+    .pack .badge{font-size:8.5px;margin-bottom:6px}
+    .sec{margin-top:18px}
+    .sec-head h2{font-size:16px}
+    .pgrid{grid-template-columns:repeat(3,1fr);gap:8px}
+    .price{padding:10px}
+  }
+
+  /* ---- надёжная раскладка: панель не наезжает на расчёты и ценники ---- */
+  @media (max-width:1080px){
+    .grid{grid-template-columns:minmax(0,1fr) !important}
+    .panel{position:static !important;max-height:none !important;overflow:visible !important;
+           top:auto !important;margin-bottom:4px}
+    .results{min-width:0}
+    .panel::after{display:none}          /* без градиента-затухания: он перекрывал кнопки */
+  }
+  /* на низких экранах sticky-панель тоже отключаем, чтобы не перекрывать контент */
+  @media (max-height:620px){
+    .panel{position:static !important;max-height:none !important;overflow:visible !important}
+  }
+  /* панель со своей прокруткой не должна перекрывать заголовки секций */
+  .panel{overscroll-behavior:contain}
+
+
+
+  /* планшет и узкие окна: панель в одну колонку, но с комфортной шириной контролов */
+  @media (min-width:641px) and (max-width:1080px){
+    .panel{max-width:720px;margin-inline:auto;width:100%}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#211a16"/><path d="M14 40 32 18l18 22" fill="none" stroke="#e08a5f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 40v12h24V40" fill="none" stroke="#f5f2ed" stroke-width="5" stroke-linejoin="round" stroke-dasharray="6 6"/></svg>
+      <span><small>снос и демонтаж</small><b>Дом 5×7 · ценники</b></span>
+    </a>
+    <nav class="topnav">
+      <a href="#packs">Пакеты</a>
+      <a href="#prices">Ценники</a>
+      <a href="#calc">Калькулятор</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <button class="btn primary sm" id="printBtn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9V3h12v6M6 18H4v-6h16v6h-2M8 14h8v7H8z"/></svg>
+      Скачать прайс
+    </button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-in">
+    <div>
+      <span class="eyebrow">снос · демонтаж · вывоз · 35 м²</span>
+      <h1>Снос дома 5×7 — <em>ценники без сюрпризов</em></h1>
+      <p class="lead">Каркасный дом на винтовых сваях разбирается за 1–3 дня. Ниже — цены на каждую работу: от кровли до выкручивания свай, с погрузкой и вывозом мусора. Считайте сами, до звонка.</p>
+      <div class="hero-cta">
+        <a class="btn accent" href="#calc">Посчитать мой снос</a>
+        <a class="btn" href="#prices">Смотреть ценники</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b class="num" id="heroRate">2 900 ₽/м²</b><span>полный снос</span></div>
+        <div class="stat"><b class="num" id="heroDays">2–3 дня</b><span>срок работ</span></div>
+        <div class="stat"><b class="num" id="heroVol">27 м³</b><span>мусора к вывозу</span></div>
+        <div class="stat"><b class="num" id="heroSalvage">84 000 ₽</b><span>вернуть за сваи</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <svg class="viz" viewBox="0 0 580 360" role="img" aria-label="Схема дома с ценниками на демонтаж">
+        <defs>
+          <linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf0e6"/><stop offset="1" stop-color="#f7f5f1"/></linearGradient>
+          <pattern id="hatch2" width="7" height="7" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+            <line x1="0" y1="0" x2="0" y2="7" stroke="#ddd4c7" stroke-width="1.4"/>
+          </pattern>
+        </defs>
+        <rect width="580" height="360" rx="24" fill="url(#bg1)"/>
+        <rect x="0" y="272" width="580" height="88" fill="url(#hatch2)" opacity=".5"/>
+        <line x1="0" y1="272" x2="580" y2="272" stroke="#cfc5b6" stroke-width="2"/>
+
+        <!-- сваи -->
+        <g fill="#9aa39d">
+          <rect x="126" y="216" width="8" height="104" rx="2"/><rect x="196" y="216" width="8" height="104" rx="2"/>
+          <rect x="266" y="216" width="8" height="104" rx="2"/><rect x="336" y="216" width="8" height="104" rx="2"/>
+          <rect x="406" y="216" width="8" height="104" rx="2"/><rect x="476" y="216" width="8" height="104" rx="2"/>
+        </g>
+        <!-- ростверк -->
+        <rect x="118" y="202" width="366" height="14" rx="3" fill="#3b4a44"/>
+        <!-- стены (пунктир = демонтаж) -->
+        <rect x="124" y="112" width="354" height="90" fill="#fffdfa" stroke="#c9bdb0" stroke-width="2" stroke-dasharray="8 6"/>
+        <g stroke="#e8e0d6" stroke-width="1.3" stroke-dasharray="4 5">
+          <line x1="177" y1="112" x2="177" y2="202"/><line x1="230" y1="112" x2="230" y2="202"/>
+          <line x1="283" y1="112" x2="283" y2="202"/><line x1="336" y1="112" x2="336" y2="202"/>
+          <line x1="389" y1="112" x2="389" y2="202"/><line x1="442" y1="112" x2="442" y2="202"/>
+        </g>
+        <rect x="150" y="136" width="58" height="44" rx="3" fill="#e8eef1" stroke="#b8c4c6" stroke-width="2" stroke-dasharray="6 4"/>
+        <rect x="380" y="136" width="58" height="44" rx="3" fill="#e8eef1" stroke="#b8c4c6" stroke-width="2" stroke-dasharray="6 4"/>
+        <!-- кровля -->
+        <polygon points="104,118 301,52 498,118 480,118 301,76 122,118" fill="#8f3f20" opacity=".9"/>
+        <polygon points="104,118 301,52 498,118" fill="none" stroke="#6d2f17" stroke-width="3" stroke-linejoin="round"/>
+
+        <!-- ценники -->
+        <g>
+          <g transform="translate(344,20)">
+            <rect width="132" height="46" rx="11" fill="#b9552f"/>
+            <text class="tag" x="12" y="20">Кровля</text>
+            <text class="tagSub" x="12" y="35">от 250 ₽/м²</text>
+          </g>
+          <line x1="356" y1="66" x2="318" y2="80" stroke="#c9a58f" stroke-width="1.4" stroke-dasharray="4 4"/>
+
+          <g transform="translate(438,168)">
+            <rect width="130" height="46" rx="11" fill="#2f3a38"/>
+            <text class="tag" x="12" y="20">Каркас и стены</text>
+            <text class="tagSub" x="12" y="35">от 350 ₽/м²</text>
+          </g>
+          <line x1="438" y1="180" x2="404" y2="166" stroke="#9aa8a3" stroke-width="1.4" stroke-dasharray="4 4"/>
+
+          <g transform="translate(408,252)">
+            <rect width="150" height="46" rx="11" fill="#7a5a44"/>
+            <text class="tag" x="12" y="20">Сваи · выкрутить</text>
+            <text class="tagSub" x="12" y="35">900 ₽/шт · 24 шт</text>
+          </g>
+          <line x1="404" y1="260" x2="420" y2="262" stroke="#a08d7c" stroke-width="0"/>
+
+          <g transform="translate(24,252)">
+            <rect width="140" height="46" rx="11" fill="#5d6b66"/>
+            <text class="tag" x="12" y="20">Вывоз мусора</text>
+            <text class="tagSub" x="12" y="35">от 1 100 ₽/м³</text>
+          </g>
+          <line x1="170" y1="260" x2="240" y2="268" stroke="#a8b1ac" stroke-width="1.4" stroke-dasharray="4 4"/>
+        </g>
+      </svg>
+      <div class="herototal">
+        <span>полный снос под пятно</span>
+        <b class="num" id="heroTotal">— ₽</b>
+        <em>дом 35 м² · сваи выкручены · мусор вывезен</em>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main>
+  <div class="wrap"><div class="printhead" id="printHead"></div></div>
+
+  <!-- ПАКЕТЫ -->
+  <section class="wrap sec" id="packs">
+    <div class="sec-head">
+      <div class="kicker">три готовых сценария</div>
+      <h2>Пакеты цен на снос дома 5×7</h2>
+      <p>Собраны из тех же ценников, что ниже, но с пакетной скидкой. Все суммы — для дома 35 м² на винтовых сваях, с погрузкой и утилизацией.</p>
+    </div>
+    <div class="packs" id="packsGrid"></div>
+  </section>
+
+  <!-- ЦЕННИКИ -->
+  <section class="wrap sec" id="prices">
+    <div class="sec-head">
+      <div class="kicker">прайс по работам</div>
+      <h2>Ценники на каждую работу</h2>
+      <p>Можно брать по отдельности: только снести кровлю, только выкрутить сваи или всё вместе. Примеры стоимости посчитаны для дома 5×7 м.</p>
+    </div>
+    <div id="priceGroups"></div>
+    <p class="hint" style="margin-top:16px">Цены — средние по РФ, IV квартал 2026 г., с учётом ручного демонтажа. Точная стоимость — после осмотра: влияет подъезд, высота, состояние конструкций и объём мусора.</p>
+  </section>
+
+  <!-- КАЛЬКУЛЯТОР -->
+  <section class="wrap sec" id="calc">
+    <div class="sec-head">
+      <div class="kicker">калькулятор</div>
+      <h2>Соберите свой снос</h2>
+      <p>Отметьте, что нужно сделать. Сумма пересчитывается сразу, вместе с вывозом мусора и сроком бригады.</p>
+    </div>
+
+    <div class="grid">
+      <aside class="card panel" aria-label="Параметры сноса">
+        <div class="pgroup-in">
+          <h4><i>1</i> Объект</h4>
+          <div class="field">
+            <div class="row"><label for="len">Длина дома</label><span class="val num" id="lenV">7,0 м</span></div>
+            <input type="range" id="len" min="4" max="12" step="0.5" value="7">
+          </div>
+          <div class="field">
+            <div class="row"><label for="wid">Ширина дома</label><span class="val num" id="widV">5,0 м</span></div>
+            <input type="range" id="wid" min="3" max="8" step="0.5" value="5">
+          </div>
+          <p class="hint" id="areaHint"><b>35 м²</b> — дом 5×7, как в примере</p>
+          <div class="field" style="margin-top:12px">
+            <div class="row"><label for="floors">Этажность / высота</label></div>
+            <select id="floors">
+              <option value="1" selected>1 этаж, до 3 м</option>
+              <option value="1.5">1 этаж с мансардой</option>
+              <option value="2">2 этажа</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="pgroup-in">
+          <h4><i>2</i> Что делаем</h4>
+          <div class="checks">
+            <label class="switch"><input type="checkbox" id="wRoof" checked> Кровля и стропила</label>
+            <label class="switch"><input type="checkbox" id="wWalls" checked> Стены, утепление, окна и двери</label>
+            <label class="switch"><input type="checkbox" id="wFloor" checked> Пол и лаги</label>
+            <label class="switch"><input type="checkbox" id="wGrillage" checked> Обвязка (ростверк)</label>
+          </div>
+        </div>
+
+        <div class="pgroup-in">
+          <h4><i>3</i> Сваи</h4>
+          <div class="field">
+            <div class="seg" data-key="piles">
+              <button data-val="out" class="on">Выкрутить</button>
+              <button data-val="cut">Срезать</button>
+              <button data-val="keep">Оставить</button>
+            </div>
+            <p class="hint" id="pileHint">Винтовые сваи выкручиваем и передаём вам — их можно использовать повторно или продать.</p>
+          </div>
+        </div>
+
+        <div class="pgroup-in">
+          <h4><i>4</i> Мусор</h4>
+          <div class="field">
+            <div class="seg col" data-key="debris">
+              <button data-val="truck" class="on">Самосвал · вывоз</button>
+              <button data-val="cont8">Контейнер 8 м³</button>
+              <button data-val="cont20">Контейнер 20 м³</button>
+              <button data-val="none">Вывезу сам</button>
+            </div>
+            <p class="hint" id="debrisHint">Считаем по объёму: погрузка, доставка, полигон.</p>
+          </div>
+        </div>
+
+        <div class="pgroup-in">
+          <h4><i>5</i> Условия</h4>
+          <div class="field">
+            <div class="row"><label for="access">Подъезд</label></div>
+            <select id="access">
+              <option value="free" selected>Свободный, техника заезжает</option>
+              <option value="narrow">Узкий проезд / двор</option>
+              <option value="manual">Без техники, всё вручную</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="switch"><input type="checkbox" id="crane"> Манипулятор (смена 14 000 ₽)</label>
+          </div>
+          <div class="field">
+            <label class="switch"><input type="checkbox" id="urgent"> Срочно, за 1 день</label>
+          </div>
+          <div class="field">
+            <div class="row"><label for="region">Коэффициент региона</label><span class="val num" id="regionV">×1,00</span></div>
+            <input type="range" id="region" min="0.85" max="1.35" step="0.01" value="1">
+            <p class="hint">Москва и СПб ≈ 1,20–1,30, юг ≈ 0,90.</p>
+          </div>
+        </div>
+
+        <div class="pgroup-in">
+          <h4><i>6</i> Дополнительно</h4>
+          <div class="checks">
+            <label class="switch"><input type="checkbox" id="xUtil"> Отключить сети (электрика)</label>
+            <label class="switch"><input type="checkbox" id="xSeptic"> Демонтаж септика / ямы</label>
+            <label class="switch"><input type="checkbox" id="xTrees"> Спил деревьев на участке</label>
+          </div>
+          <div class="field" id="treesField" style="margin-top:12px">
+            <div class="row"><label for="trees">Сколько деревьев</label><span class="val num" id="treesV">1 шт</span></div>
+            <input type="range" id="trees" min="1" max="10" step="1" value="1">
+          </div>
+        </div>
+
+        <div class="pgroup-in" style="display:flex;gap:8px">
+          <button class="btn sm" id="resetBtn">Сбросить</button>
+          <button class="btn sm" id="shareBtn">Ссылка на расчёт</button>
+        </div>
+      </aside>
+
+      <div class="results">
+        <div class="card total">
+          <div class="tlabel">итого за снос · IV квартал 2026</div>
+          <div class="big num" id="grand">— ₽</div>
+          <div class="sub" id="grandSub">≈ — ₽/м² · срок —</div>
+          <div class="tmeta">
+            <div><span>площадь</span><b class="num" id="mArea">35 м²</b></div>
+            <div><span>свай</span><b class="num" id="mPiles">24 шт</b></div>
+            <div><span>мусора</span><b class="num" id="mVol">27 м³</b></div>
+            <div><span>срок</span><b id="mDays">2–3 дня</b></div>
+            <div><span>бригада</span><b id="mCrew">3–4 чел.</b></div>
+          </div>
+          <div class="tactions">
+            <button class="btn light" id="printBtn2">Скачать PDF / печать</button>
+            <button class="btn" id="csvBtn">Скачать CSV</button>
+            <button class="btn" id="copyBtn">Скопировать расчёт</button>
+          </div>
+        </div>
+
+        <div class="savebox">
+          <div class="ico">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>
+          </div>
+          <div>
+            <b>Сваи остаются у вас</b>
+            <p id="salvageText">24 винтовые сваи можно выкрутить и продать или поставить на новом доме.</p>
+          </div>
+          <div class="amount num" id="salvage">84 000 ₽</div>
+        </div>
+
+        <div class="card">
+          <div class="lines">
+            <div class="lhead"><h3>Расчёт по позициям</h3><span id="linesCount">—</span></div>
+            <div id="lines"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="wrap sec" id="faq">
+    <div class="sec-head">
+      <div class="kicker">частые вопросы</div>
+      <h2>Что обычно спрашивают</h2>
+    </div>
+    <div class="faq">
+      <details class="q" open><summary>Нужно ли разрешение на снос такого дома?</summary>
+        <p>Для садового дома или объекта ИЖС на своём участке отдельное разрешение на снос не требуется — достаточно уведомить местную администрацию о сноске объекта ИЖС (если дом был зарегистрирован) и снять его с кадастрового учёта. Мы подскажем порядок и подготовим акт выполненных работ, который пригодится для Росреестра.</p></details>
+      <details class="q"><summary>Сколько мусора получится и куда его девают?</summary>
+        <p>Каркасник 35 м² даёт примерно 25–30 м³ рыхлого мусора после разборки. Древесина идёт на щепу или полигон, металл (кровля, крепёж, сваи) — на вторсырьё, минеральная вата и OSB — на утилизацию. Вывоз и полигон уже входят в ценники, отдельно платить не придётся.</p></details>
+      <details class="q"><summary>Можно ли сохранить винтовые сваи?</summary>
+        <p>Да, это самый выгодный вариант: аккуратно выкручиваем сваи, промываем и передаём вам. Они повторно используются на новом доме или продаются по 3 000–4 000 ₽ за штуку. В смете это отдельная строка 900 ₽/сваю, и мы сразу показываем, сколько вы возвращаете.</p></details>
+      <details class="q"><summary>Что будет с участком после сноса?</summary>
+        <p>Убираем все конструкции выше грунта, выкручиваем сваи, вывозим мусор, засыпаем ямы и выравниваем пятно. По запросу планируем участок, укладываем геотекстиль под будущую площадку или готовим основание под новый дом.</p></details>
+      <details class="q"><summary>Можно ли снести частично — например, только кровлю?</summary>
+        <p>Да. Отметьте в калькуляторе только нужные работы: демонтаж кровли, стен или пола считается отдельно, мусор — по фактическому объёму. Минимальный выезд бригады — 12 000 ₽.</p></details>
+      <details class="q"><summary>Как быстро приедете и что входит в цену?</summary>
+        <p>Выезд на осмотр и оценку — в течение 1–2 дней, работы — обычно в течение недели. В ценники входят ручной демонтаж, погрузка, вывоз, утилизация, уборка пятна и подготовка акта. Не входят: отключение сетей от поставщика, демонтаж фундаментов глубже 30 см и работа с соседними постройками.</p></details>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="wrap">
+    <div class="cta">
+      <div>
+        <h2>Снести дом 5×7 можно за один выезд</h2>
+        <p>Пришлите адрес и пару фото — посчитаем точно и зафиксируем цену в договоре. Сваи по желанию сохраним.</p>
+      </div>
+      <div class="btnrow">
+        <a class="btn accent" href="tel:+70000000000" id="callBtn">Позвонить</a>
+        <a class="btn" href="mailto:hello@example.ru">Написать</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>Снос дома 5×7 · ценник-конструктор. Цены — ориентир, IV квартал 2026.</span>
+    <span>Один HTML-файл · GitHub Pages ready · <a href="index.html">смета строительства такого дома</a></span>
+  </div>
+</footer>
+
+<div class="toast" id="toast">Готово</div>
+
+<script>
+/* ============================================================
+   ЦЕННИКИ НА СНОС ДОМА 5×7 · один файл, без зависимостей
+   Правьте цены в блоке PRICES — всё пересчитается само.
+   ============================================================ */
+const PRICES = {
+  roof: 250,        // ₽/м² — демонтаж кровельного покрытия
+  rafters: 220,     // ₽/м² — стропила и обрешётка
+  walls: 350,       // ₽/м² — обшивка, каркас, окна целиком (за м² стены)
+  insul: 150,       // ₽/м² — демонтаж утеплителя с выносом
+  windows: 900,     // ₽/шт — снять окно (если отдельно)
+  door: 1500,       // ₽/шт
+  floor: 300,       // ₽/м² — пол и лаги
+  grillage: 300,    // ₽/м — обвязка
+  pileOut: 900,     // ₽/шт — выкрутить винтовую сваю
+  pileCut: 1200,    // ₽/шт — срезать сваю/столб
+  debris: 1100,     // ₽/м³ — погрузка + вывоз + полигон
+  cont8: 22000, cont20: 32000,   // контейнер с вывозом, ₽/шт
+  crane: 14000,     // манипулятор, смена
+  utility: 6000, septic: 25000, tree: 2500,
+  minimum: 12000,   // минимальный выезд
+  access: { free: 1, narrow: 1.2, manual: 1.45 },
+  urgency: 1.25,
+  floors: { '1': 1, '1.5': 1.15, '2': 1.3 },
+  pileResale: 3500, // сколько стоит б/у свая при перепродаже
+  debrisPerM2: 0.78 // м³ мусора на м² дома
+};
+
+/* ---------- расчёт ---------- */
+const round100 = v => Math.round(v / 100) * 100;
+const fmt = v => new Intl.NumberFormat('ru-RU').format(Math.round(v / 100) * 100) + ' ₽';
+const fmtN = (v, d = 0) => new Intl.NumberFormat('ru-RU', { minimumFractionDigits: d, maximumFractionDigits: d }).format(v);
+const plural = (n, f) => {
+  const a = Math.abs(n) % 100, b = a % 10;
+  return (a > 10 && a < 20) ? f[2] : b > 1 && b < 5 ? f[1] : b === 1 ? f[0] : f[2];
+};
+
+// объём мусора, м³: рыхлый объём после разборки каркасника + запас 15%
+function debrisVolume(d) {
+  let v = 0;
+  if (d.wRoof) v += d.roofA * 0.06;
+  if (d.wWalls) v += d.wallA * 0.18 + (d.wallA + d.area) * 0.045;
+  if (d.wFloor) v += d.area * 0.10;
+  if (d.wGrillage) v += d.per * 0.04;
+  return Math.round(v * 1.15);
+}
+
+function compute(s) {
+  const L = s.len, W = s.wid, area = L * W, per = 2 * (L + W);
+  const floorsK = PRICES.floors[s.floors] || 1;
+  const wallH = 2.7 * floorsK;
+  const roofA = (Math.tan(25 * Math.PI / 180) ? (W / 2) / Math.cos(25 * Math.PI / 180) * 2 * (L + 0.7) : W * L);
+  const wallA = Math.max(per * wallH - 12, area * 0.9);
+  const piles = (Math.floor(L / 1.0) + 1) * (W >= 3.5 ? 3 : 2);
+
+  const items = [];
+  const add = (name, note, qty, sum) => {
+    if (qty && sum > 0) items.push({ name, note, qty, sum: round100(sum) });
+  };
+
+  // надземная часть
+  if (s.wRoof) {
+    add('Демонтаж кровельного покрытия', 'металл / мягкая черепица, спуск вниз', `${fmtN(roofA, 0)} м²`, roofA * PRICES.roof);
+    add('Демонтаж стропил и обрешётки', 'с сохранением или на выброс', `${fmtN(roofA, 0)} м²`, roofA * PRICES.rafters);
+  }
+  if (s.wWalls) {
+    add('Демонтаж стен и обшивки', 'OSB, каркас, окна и двери целиком', `${fmtN(wallA, 0)} м²`, wallA * PRICES.walls);
+    add('Демонтаж утеплителя', 'минвата + мембраны, с выносом', `${fmtN(wallA + area, 0)} м²`, (wallA + area) * PRICES.insul);
+  }
+  if (s.wFloor) {
+    add('Демонтаж пола и лаг', 'чистовой пол, OSB, лаги', `${fmtN(area, 0)} м²`, area * PRICES.floor);
+  }
+  if (s.wGrillage) {
+    add('Демонтаж обвязки', 'брус 200×200 по периметру', `${fmtN(per, 0)} м`, per * PRICES.grillage);
+  }
+
+  // сваи
+  if (s.piles === 'out') add('Выкручивание винтовых свай', 'с сохранением, промывка, передача вам', `${piles} шт`, piles * PRICES.pileOut);
+  if (s.piles === 'cut') add('Срезание свай / столбов', 'без сохранения, срезка под землю', `${piles} шт`, piles * PRICES.pileCut);
+
+  // мусор
+  const vol = debrisVolume({ ...s, roofA, wallA, area, per });
+  if (s.debris === 'truck') add('Погрузка и вывоз мусора', 'самосвал, полигон, утилизация', `${vol} м³`, vol * PRICES.debris);
+  if (s.debris === 'cont8' || s.debris === 'cont20') {
+    const cap = s.debris === 'cont8' ? 8 : 20;
+    const n = Math.max(1, Math.ceil(vol / cap));
+    add(s.debris === 'cont8' ? 'Контейнер 8 м³ с вывозом' : 'Контейнер 20 м³ с вывозом',
+        `погрузка, вывоз, полигон · ${n} шт`, `${n} шт`, n * (s.debris === 'cont8' ? PRICES.cont8 : PRICES.cont20));
+  }
+
+  // техника и допы
+  if (s.crane) add('Манипулятор (кран-борт)', 'смена с водителем, подъём конструкций', '1 смена', PRICES.crane);
+  if (s.xUtil) add('Отключение сетей', 'воздушка / ввод от щита', '1 компл.', PRICES.utility);
+  if (s.xSeptic) add('Демонтаж септика / ямы', 'откачка, заполнение, утилизация', '1 компл.', PRICES.septic);
+  if (s.xTrees) add('Спил деревьев', 'валка, спил, вывоз порубочных остатков', `${s.trees} шт`, s.trees * PRICES.tree);
+
+  // коэффициенты
+  const kAccess = PRICES.access[s.access];
+  const kUrg = s.urgent ? PRICES.urgency : 1;
+  items.forEach(i => { i.sum = round100(i.sum * kAccess * kUrg * s.region); });
+
+  const mats = items.reduce((n, i) => n + i.sum, 0);
+  const total = Math.max(items.length ? PRICES.minimum : 0, mats);
+  const salvaged = s.piles === 'out' ? Math.round(piles * PRICES.pileResale * s.region) : 0;
+
+  // срок и бригада
+  const work = (s.wRoof ? 1 : 0) + (s.wWalls ? 1.2 : 0) + (s.wFloor ? 0.8 : 0) + (s.wGrillage ? 0.5 : 0) + (s.piles === 'keep' ? 0 : 0.4);
+  const base = Math.max(0.5, work * 0.55 * (area / 35) * floorsK) * (s.access === 'manual' ? 1.35 : 1);
+  const days = Math.max(1, Math.round(base * (s.urgent ? 0.55 : 1)));
+  const crew = area > 45 || floorsK > 1.15 ? '4–5 чел.' : '3–4 чел.';
+
+  return { items, total, mats, vol, salvaged, piles, area, per, roofA, wallA, days, crew, kAccess, kUrg };
+}
+
+/* ---------- ценники (прайс-лист) ---------- */
+const DEMO = { len: 7, wid: 5 };
+function demoPrice() {
+  const L = DEMO.len, W = DEMO.wid, area = L * W, per = 2 * (L + W);
+  const roofA = (W / 2) / Math.cos(25 * Math.PI / 180) * 2 * (L + 0.7);
+  const wallA = Math.max(per * 2.7 - 12, area * 0.9);
+  const piles = 24;
+  return {
+    roofA, wallA, area, per, piles,
+    roof: roofA * PRICES.roof, rafters: roofA * PRICES.rafters,
+    walls: wallA * PRICES.walls, insul: (wallA + area) * PRICES.insul,
+    floor: area * PRICES.floor, grillage: per * PRICES.grillage,
+    pileOut: piles * PRICES.pileOut, pileCut: piles * PRICES.pileCut,
+    debris: debrisVolume({ wRoof: true, wWalls: true, wFloor: true, wGrillage: true, roofA, wallA, area, per }) * PRICES.debris
+  };
+}
+
+/* ---------- пакеты ---------- */
+function packages(s) {
+  // пакеты — это фиксированные предложения, поэтому считаем их от полного объёма работ
+  const canon = {
+    len: s.len, wid: s.wid, region: s.region, trees: 1, floors: s.floors, access: 'free',
+    wRoof: true, wWalls: true, wFloor: true, wGrillage: true,
+    crane: false, urgent: false, xUtil: false, xSeptic: false, xTrees: false,
+    piles: 'out', debris: 'truck'
+  };
+  const R = compute(canon);
+  const sum = re => R.items.filter(i => re.test(i.name)).reduce((a, i) => a + i.sum, 0);
+  const overhead = sum(/кровельн|стропил|стен и обшивки|утеплителя|пола и лаг/);
+  const debris = sum(/вывоз|Контейнер/);
+  const base = sum(/обвязки/);
+  const piles = sum(/Выкручивание/);
+
+  const A = overhead + debris;
+  const B = A + base + piles;
+  const C = B + PRICES.crane;
+  return {
+    A: round100(A * 0.96), B: round100(B * 0.92), C: round100(C * 0.90),
+    full: B, area: R.area, piles: R.piles, vol: R.vol, days: R.days
+  };
+}
+
+/* ============================================================
+   UI
+   ============================================================ */
+(function () {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const D = { len: 7, wid: 5, region: 1, trees: 1 };
+  const SEG = { piles: 'out', debris: 'truck' };
+
+  function state() {
+    const s = {
+      len: +$('len').value, wid: +$('wid').value, region: +$('region').value, trees: +$('trees').value,
+      floors: $('floors').value, access: $('access').value,
+      wRoof: $('wRoof').checked, wWalls: $('wWalls').checked, wFloor: $('wFloor').checked, wGrillage: $('wGrillage').checked,
+      crane: $('crane').checked, urgent: $('urgent').checked,
+      xUtil: $('xUtil').checked, xSeptic: $('xSeptic').checked, xTrees: $('xTrees').checked
+    };
+    document.querySelectorAll('.seg').forEach(seg => { s[seg.dataset.key] = seg.querySelector('.on').dataset.val; });
+    return s;
+  }
+
+  function renderPrices() {
+    const d = demoPrice();
+    const groups = [
+      {
+        title: 'Надземная часть',
+        items: [
+          { n: 'Демонтаж кровельного покрытия', p: PRICES.roof, u: 'м²', ex: d.roof, note: 'металлочерепица, профнастил, мягкая черепица' },
+          { n: 'Демонтаж стропил и обрешётки', p: PRICES.rafters, u: 'м²', ex: d.rafters, note: 'включая конёк, планки, крепёж' },
+          { n: 'Демонтаж стен и обшивки', p: PRICES.walls, u: 'м²', ex: d.walls, note: 'OSB, каркас, окна и двери в стене' },
+          { n: 'Демонтаж утеплителя', p: PRICES.insul, u: 'м²', ex: d.insul, note: 'минвата, паро- и ветрозащита, с выносом' },
+          { n: 'Демонтаж пола и лаг', p: PRICES.floor, u: 'м²', ex: d.floor, note: 'чистовой пол, настил, лаги' }
+        ]
+      },
+      {
+        title: 'Основание',
+        items: [
+          { n: 'Демонтаж обвязки', p: PRICES.grillage, u: 'м', ex: d.grillage, note: 'брус 200×200, крепёж' },
+          { n: 'Выкручивание винтовых свай', p: PRICES.pileOut, u: 'шт', ex: d.pileOut, note: 'с сохранением, промывка, передача вам' },
+          { n: 'Срезание свай и столбов', p: PRICES.pileCut, u: 'шт', ex: d.pileCut, note: 'если сохранять не нужно — срезка под грунт' }
+        ]
+      },
+      {
+        title: 'Мусор и техника',
+        items: [
+          { n: 'Погрузка и вывоз мусора', p: PRICES.debris, u: 'м³', ex: d.debris, note: 'самосвал, полигон, утилизация, чеки' },
+          { n: 'Контейнер 8 м³ с вывозом', p: PRICES.cont8, u: 'шт', ex: PRICES.cont8 * 2, note: 'замена по мере наполнения, аренда 7 дней' },
+          { n: 'Контейнер 20 м³ с вывозом', p: PRICES.cont20, u: 'шт', ex: PRICES.cont20, note: 'для большого объёма и долгой разборки' },
+          { n: 'Манипулятор, смена', p: PRICES.crane, u: 'смена', ex: PRICES.crane, note: 'кран-борт, подъём конструкций и контейнеров' }
+        ]
+      },
+      {
+        title: 'Дополнительно',
+        items: [
+          { n: 'Отключение сетей', p: PRICES.utility, u: 'компл.', ex: PRICES.utility, note: 'электрика, ввод, временная схема' },
+          { n: 'Демонтаж септика / ямы', p: PRICES.septic, u: 'компл.', ex: PRICES.septic, note: 'откачка, засыпка, утилизация' },
+          { n: 'Спил деревьев', p: PRICES.tree, u: 'шт', ex: PRICES.tree, note: 'валка, спил, вывоз порубочных остатков' }
+        ]
+      }
+    ];
+    $('priceGroups').innerHTML = groups.map(g => `
+      <div class="pgroup">
+        <h3>${g.title}</h3>
+        <div class="pgrid">
+          ${g.items.map(i => `
+            <div class="price">
+              <span class="pname">${i.n}</span>
+              <span class="pval num">${fmtN(i.p)} ₽<small> /${i.u}</small></span>
+              <div class="pnote">${i.note}</div>
+              <div class="pex num">для 5×7: ≈ ${fmt(i.ex)}</div>
+            </div>`).join('')}
+        </div>
+      </div>`).join('');
+  }
+
+  function renderPacks(s) {
+    const pk = packages(s);
+    const packs = [
+      {
+        id: 'A', title: 'Демонтаж надземной части', desc: 'Сносим всё выше обвязки, сваи не трогаем',
+        sum: pk.A, save: 'скидка 4%',
+        list: ['Кровля и стропила', 'Стены, утепление, окна', 'Пол и лаги', 'Погрузка и вывоз мусора', 'Уборка пятна'],
+        foot: 'Срок 1–2 дня · сваи и обвязка остаются'
+      },
+      {
+        id: 'B', title: 'Полный снос под пятно', desc: 'Участок чистый: можно сразу ставить новый дом', hl: true,
+        sum: pk.B, save: 'скидка 8%',
+        list: ['Всё из пакета A', 'Демонтаж обвязки', 'Выкручивание свай с сохранением', 'Вывоз и утилизация', 'Выравнивание пятна'],
+        foot: 'Срок 2–3 дня · сваи возвращаем вам'
+      },
+      {
+        id: 'C', title: 'Срочный снос за 1 день', desc: 'Бригада 5 человек + манипулятор',
+        sum: pk.C, save: 'скидка 10% · техника включена',
+        list: ['Всё из пакета B', 'Манипулятор на смену', 'Усиленная бригада 5 человек', 'Работа в один день', 'Акт и фотоотчёт'],
+        foot: 'Срок 1 день · нужна заявка за 2–3 дня'
+      }
+    ];
+    $('packsGrid').innerHTML = packs.map(p => `
+      <div class="card pack ${p.hl ? 'hl' : ''}">
+        ${p.hl ? '<span class="badge">чаще выбирают</span>' : ''}
+        <h3>${p.title}</h3>
+        <div class="pdesc">${p.desc}</div>
+        <div class="pprice num">от ${fmt(p.sum)}</div>
+        <span class="pfrom num">${fmtN(p.sum / pk.area)} ₽/м² · <span class="save">${p.save}</span></span>
+        <ul>${p.list.map(li => `<li>${li}</li>`).join('')}</ul>
+        <div class="pfoot">${p.foot}</div>
+      </div>`).join('');
+  }
+
+  function renderPrintHead(r, s) {
+    const now = new Date().toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
+    $('printHead').innerHTML = `
+      <h1>Смета на снос дома ${fmtN(s.len, 1)} × ${fmtN(s.wid, 1)} м · ${fmtN(r.area, 0)} м²</h1>
+      <div class="pmeta">
+        <span>Дата: <b>${now}</b></span>
+        <span>Сваи: <b>${r.piles} шт, ${s.piles === 'out' ? 'выкрутить' : s.piles === 'cut' ? 'срезать' : 'оставить'}</b></span>
+        <span>Мусор: <b>${r.vol} м³</b></span>
+        <span>Срок: <b>${r.days} дн.</b></span>
+        <span>Итого: <b>${fmt(r.total)}</b></span>
+      </div>`;
+  }
+
+  function render() {
+    const s = state();
+    const r = compute(s);
+
+    $('lenV').textContent = fmtN(s.len, 1) + ' м';
+    $('widV').textContent = fmtN(s.wid, 1) + ' м';
+    $('treesV').textContent = s.trees + ' шт';
+    $('regionV').textContent = '×' + s.region.toFixed(2).replace('.', ',');
+    $('areaHint').innerHTML = `<b>${fmtN(r.area, 0)} м²</b> — ${r.area >= 28 && r.area <= 42 ? 'дом 5×7 и близкие размеры' : 'нестандартная площадь, смета пересчитана'}`;
+    $('pileHint').textContent = s.piles === 'out'
+      ? 'Винтовые сваи выкручиваем и передаём вам — можно использовать повторно или продать.'
+      : s.piles === 'cut' ? 'Сваи срезаем под грунт — быстрее, но металл уйдёт в металлолом.' : 'Сваи остаются в грунте — это дешевле всего, если новый дом встанет на то же пятно.';
+    $('debrisHint').textContent = s.debris === 'none'
+      ? 'Мусор вы вывозите сами — из сметы убрана погрузка и полигон.'
+      : s.debris === 'truck' ? 'Считаем по объёму: погрузка, доставка, полигон, чеки об утилизации.'
+      : 'Контейнеры подаём и меняем по мере наполнения, вывоз и полигон включены.';
+
+    $('treesField').classList.toggle('off', !s.xTrees);
+    $('grand').textContent = fmt(r.total);
+    $('grandSub').innerHTML = `≈ <b class="num">${fmtN(r.total / r.area)} ₽/м²</b> · ${r.days === 1 ? '1 день' : r.days + ' дня'}`;
+    $('mArea').textContent = fmtN(r.area, 0) + ' м²';
+    $('mPiles').textContent = r.piles + ' шт';
+    $('mVol').textContent = r.vol + ' м³';
+    $('mDays').textContent = r.days === 1 ? '1 день' : r.days + ' дня';
+    $('mCrew').textContent = r.crew;
+
+    $('salvage').textContent = r.salvaged ? fmt(r.salvaged) : '—';
+    $('salvageText').innerHTML = s.piles === 'out'
+      ? `${r.piles} ${plural(r.piles, ['винтовая свая', 'винтовые сваи', 'винтовых свай'])} выкрутим и передадим вам — можно вернуть в оборот или поставить на новом доме.`
+      : 'Сваи по вашему выбору не сохраняем — при выборе «выкрутить» здесь появится сумма возврата.';
+
+    const rows = r.items.map(i => `
+      <div class="lrow">
+        <div class="lname">${i.name}<small>${i.note}</small></div>
+        <div class="lqty">${i.qty}</div>
+        <div class="lsum num">${fmt(i.sum)}</div>
+      </div>`).join('');
+    const koef = [];
+    if (r.kAccess !== 1) koef.push(`подъезд ×${r.kAccess}`);
+    if (r.kUrg !== 1) koef.push(`срочность ×${r.kUrg}`);
+    if (s.region !== 1) koef.push(`регион ×${s.region.toFixed(2).replace('.', ',')}`);
+    $('lines').innerHTML = rows + (koef.length
+      ? `<div class="lrow"><div class="lname">Коэффициенты<small>${koef.join(' · ')}</small></div><div class="lqty"></div><div class="lsum num" style="color:var(--muted);font-weight:500">учтены</div></div>`
+      : '') + `<div class="lrow" style="border-top:1px solid var(--line);margin-top:4px">
+        <div class="lname" style="font-weight:650;color:var(--ink)">Итого за снос</div><div class="lqty">${r.vol} м³ мусора</div>
+        <div class="lsum num">${fmt(r.total)}</div></div>`;
+    $('linesCount').textContent = r.items.length + ' позиций · ' +
+      (s.debris === 'none' ? 'без вывоза' : 'вывоз включён');
+
+    $('heroRate').textContent = fmtN(Math.round(r.total / r.area / 100) * 100) + ' ₽/м²';
+    $('heroDays').textContent = r.days === 1 ? '1 день' : r.days + '–' + (r.days + 1) + ' дня';
+    $('heroVol').textContent = r.vol + ' м³';
+    $('heroSalvage').textContent = r.salvaged ? fmt(r.salvaged) : '—';
+    $('heroTotal').textContent = fmt(r.total);
+
+    renderPacks(s);
+    renderPrintHead(r, s);
+    last = { s, r };
+  }
+
+  /* ---------- экспорт ---------- */
+  let last = null;
+  function csv() {
+    const rows = [['Позиция', 'Описание', 'Объём', 'Стоимость, ₽']];
+    last.r.items.forEach(i => rows.push([i.name, i.note, i.qty, i.sum]));
+    rows.push([]);
+    rows.push(['', '', 'ИТОГО', last.r.total]);
+    rows.push(['', '', 'Возврат за сваи', last.r.salvaged]);
+    return '\uFEFF' + rows.map(r => r.map(c => `"${String(c).replace(/"/g, '""')}"`).join(';')).join('\r\n');
+  }
+
+  function download(name, text) {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([text], { type: 'text/csv;charset=utf-8' }));
+    a.download = name;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  }
+
+  const toast = m => {
+    const el = $('toast'); el.textContent = m; el.classList.add('on');
+    clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove('on'), 1900);
+  };
+  async function copy(text, msg) {
+    try { await navigator.clipboard.writeText(text); toast(msg); }
+    catch (e) { toast('Не удалось скопировать — выделите вручную'); }
+  }
+
+  function toHash() {
+    const s = last.s, q = new URLSearchParams();
+    ['len', 'wid', 'region', 'trees', 'floors', 'access', 'piles', 'debris'].forEach(k => q.set(k, s[k]));
+    ['wRoof', 'wWalls', 'wFloor', 'wGrillage', 'crane', 'urgent', 'xUtil', 'xSeptic', 'xTrees']
+      .forEach(k => q.set(k, s[k] ? 1 : 0));
+    return '#' + q.toString();
+  }
+
+  function fromHash() {
+    if (location.hash.length < 3) return;
+    const q = new URLSearchParams(location.hash.slice(1));
+    try {
+      ['len', 'wid', 'region', 'trees'].forEach(k => {
+        if (q.has(k)) $(k).value = Math.min(+$(k).max, Math.max(+$(k).min, +q.get(k)));
+      });
+      ['floors', 'access'].forEach(k => { if (q.has(k)) $(k).value = q.get(k); });
+      ['wRoof', 'wWalls', 'wFloor', 'wGrillage', 'crane', 'urgent', 'xUtil', 'xSeptic', 'xTrees']
+        .forEach(k => { if (q.has(k)) $(k).checked = q.get(k) === '1'; });
+      document.querySelectorAll('.seg').forEach(seg => {
+        const k = seg.dataset.key;
+        if (q.has(k)) seg.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.val === q.get(k)));
+      });
+    } catch (e) {}
+  }
+
+  function bind() {
+    ['len', 'wid', 'region', 'trees', 'floors', 'access', 'wRoof', 'wWalls', 'wFloor', 'wGrillage',
+     'crane', 'urgent', 'xUtil', 'xSeptic', 'xTrees'].forEach(id => {
+      $(id).addEventListener('input', render);
+      $(id).addEventListener('change', render);
+    });
+    document.querySelectorAll('.seg').forEach(seg => seg.addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b) return;
+      seg.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+      render();
+    }));
+    $('printBtn').addEventListener('click', () => window.print());
+    $('printBtn2').addEventListener('click', () => window.print());
+    $('csvBtn').addEventListener('click', () => { download(`snos-${last.s.len}x${last.s.wid}.csv`, csv()); toast('CSV скачан'); });
+    $('copyBtn').addEventListener('click', () => copy(
+      `Снос дома ${last.s.len}×${last.s.wid} м (${fmtN(last.r.area, 0)} м²): ${fmt(last.r.total)}, ` +
+      `срок ${last.r.days} дн., мусора ${last.r.vol} м³, возврат за сваи ${fmt(last.r.salvaged)}.`,
+      'Расчёт скопирован'));
+    $('shareBtn').addEventListener('click', async () => {
+      history.replaceState(null, '', toHash());
+      await copy(location.href, 'Ссылка на расчёт скопирована');
+    });
+    $('resetBtn').addEventListener('click', () => {
+      $('len').value = D.len; $('wid').value = D.wid; $('region').value = D.region; $('trees').value = D.trees;
+      $('floors').value = '1'; $('access').value = 'free';
+      ['wRoof', 'wWalls', 'wFloor', 'wGrillage'].forEach(k => $(k).checked = true);
+      ['crane', 'urgent', 'xUtil', 'xSeptic', 'xTrees'].forEach(k => $(k).checked = false);
+      document.querySelectorAll('.seg').forEach(seg => seg.querySelectorAll('button')
+        .forEach(b => b.classList.toggle('on', b.dataset.val === SEG[seg.dataset.key])));
+      history.replaceState(null, '', location.pathname);
+      render(); toast('Параметры сброшены');
+    });
+
+  }
+
+  renderPrices();
+  fromHash();
+  bind();
+  render();
+})();
+</script>
+</body>
+</html>
